@@ -6,6 +6,7 @@ tts.zip
 *.log
 
 # 비밀
+passcode.txt
 anthropic.key
 *.key
 .env
